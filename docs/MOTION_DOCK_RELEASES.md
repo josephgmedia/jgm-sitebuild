@@ -86,3 +86,24 @@ The website now links to the current aescripts ZXP/UXP Installer instead of the
 ExManCmd-based installer at zxpinstaller.com. The exact warning on the user's home
 machine remains subject to retesting there; schema validation alone does not prove
 that a particular Adobe app-registration/installer detection issue is resolved.
+
+## Project folders (2.9.0)
+
+The Project tab creates only checked AE Project-panel folders. Every folder is
+optional; choosing a child includes the required ancestors. Select all and Clear
+selection are supported. Choices persist in the existing local preferences.
+The host validates choices, resolves existing folders before making changes,
+recognises older numbered folder names within the correct parent, and rolls back
+new folders if construction fails. No active comp is required. Nothing runs at startup.
+
+Comps has Scenes, Characters and Precomps; main comps stay directly under Comps.
+Assets includes AEP/AI/PSD Imports, Audio categories, Footage, Images/Logos and
+Textures. Pre-renders, Reference and Archive are individually selectable roots.
+No disk folders are created, and existing items are not moved or renamed.
+
+AE's separate New Project loads template preference must be disabled by the user
+if they want the old startup template to stop loading. Motion Dock does not change
+application preferences. ROI workflow changes remain paused.
+
+Updates also recognise the installer-created Motion Dock folder name while retaining
+bundle identity, pinned-key, path and signature-package checks.
