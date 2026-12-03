@@ -107,3 +107,29 @@ application preferences. ROI workflow changes remain paused.
 
 Updates also recognise the installer-created Motion Dock folder name while retaining
 bundle identity, pinned-key, path and signature-package checks.
+
+## Label sync (2.10.0)
+
+Project > Label colours adds Auto-sync, Sync now and Follow folder. Auto-sync is
+opt-in and remembered locally. It polls while the panel is open; it waits during
+renders and other panel actions. Quiet ticks do not add Undo steps or status spam.
+
+The first scan preserves existing source and timeline colours. New sources inherit
+their immediate folder label. Existing source items keep their own labels unless
+the user selects them in the Project panel and chooses Follow folder. A manual
+source-label change disables inheritance for that source. Folder labels are never
+inherited recursively. Timeline layers follow their source unless they have custom
+labels. Locked layers are skipped until unlocked and scanned again. Source changes
+use AVItem.usedIn to scan affected compositions, and the active comp is monitored
+for new layers and manual overrides. No job-specific colour names are hard-coded.
+
+Watch state stays in the current AE project/session and survives panel host reloads.
+Switching projects establishes a fresh baseline. No sidecars, project comments,
+markers, XMP or label-preference changes are used. Only label attributes change;
+failed writes restore previous values. Background failures stop the watcher.
+
+Logic tests cover the Tai Kwun source/character exceptions, imports/moves, every
+source instance, manual labels, render/lock handling, project boundaries, Undo and
+write rollback. Browser tests cover opt-in/persistence/error pause/compact layout.
+The live read-only AE check did not return a result and is not counted as passed.
+Auto-sync remains off by default; enabling it on a live project is a user action.

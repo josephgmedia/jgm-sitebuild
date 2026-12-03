@@ -2,25 +2,25 @@
   "release": {
     "schema": 1,
     "extensionId": "studio.artist.motiondock",
-    "version": "2.9.0",
-    "publishedAt": "2026-12-02T00:03:15.114Z",
-    "downloadUrl": "https://www.josephgmedia.com/downloads/motion-dock/Motion-Dock-2.9.0.zip",
-    "sha256": "b4b351e599a5d19e7c34275d212d3b1cfa6dc6b7d5d8a119eab1447de3445f42",
-    "size": 426428,
+    "version": "2.10.0",
+    "publishedAt": "2026-12-03T01:27:42.321Z",
+    "downloadUrl": "https://www.josephgmedia.com/downloads/motion-dock/Motion-Dock-2.10.0.zip",
+    "sha256": "ec4529cdd3f69f13e8cfced4db5ffe1bd9ed0f5bf26e82d2514a40a85df5b9fa",
+    "size": 430472,
     "installer": {
-      "url": "https://www.josephgmedia.com/downloads/motion-dock/Motion-Dock-2.9.0.zxp",
-      "sha256": "f0b4b47923ccb98b77db99eb440464cba313fe5559a28dc907cd0714acf53596",
-      "size": 445108
+      "url": "https://www.josephgmedia.com/downloads/motion-dock/Motion-Dock-2.10.0.zxp",
+      "sha256": "81a95b2a3f667d568fa1b2b6261a49a174d52127e2d4e82fbdc1b3e8341c4947",
+      "size": 449616
     },
     "notes": [
-      "Project tab with a fully selectable folder structure.",
-      "Remember folder choices and reuse existing folders.",
-      "Characters and AI/PSD/AEP import folders included."
+      "Optional folder-to-source and source-to-timeline label sync.",
+      "Preserves existing custom item and layer colours.",
+      "Auto-sync, Sync now and Follow folder in the Project tab."
     ],
     "requires": {
       "platform": "windows",
       "afterEffects": "2026"
     }
   },
-  "signature": "LhgvlzmMi5yeCqshSf8yFLrlSHOSTT1TAyJS2KcmGIYbywLio46RwRmn80HC3FmeWvYHmp79O+VVxEDA2TcZbKFG+RUtstYYq8dLzUV874a7DuUERpcezm0FOBjbn3Fb4NH/dK4LGgzByF6c7a8hB7pVckb9e0NKz2MO7i1n6NX5532I4RQjegDm9zEmljW9/OI+wloRYp68Ym1FoJkFLNalBSVIJfPM/HWupsoMcUYdkYjnvqrmhb9qNiWnFb/JjkXlo/5ss+eJCoeIeQhjk9vlMINjkLFkOHYivbNsIx1YHqmU4qjhOjyqphczmERCh0sySOqobyykmOukI6t2AZZBiKMvfILKTDcyq1QRo2p7F4Rkd4iDF+NOu7zm1L7Dvy7VchJKTtW3souc+WqRDxqMllzbWhFMX9eHKfmQUjvK4BpgZVY144NguISRmJDsAbXj0hJjbI6a3TmDtoPWnallYxEH3QRdbIF6/abbqKr181DnvwpGfy3dyBXDNx7b"
+  "signature": "BOqYZryFGuK4T0GHvCdm+a6RmAXj2PkMae2MJA69vSYEmZY9jbrfyGj5IC5z20ZBJE3GNg0CS3e69VUZsVpPlcd2pDJPxlLCb0Jb6Noqpc58+9P40riY4EPJFKICcJ4lqKltmKnpiock3nvIp1OdCC6Owj1nJrijoPW/S/Y/JvO+FBuI/ETLRWFSh4lVdA6qr+lHKwoXWptJZ1OcYF6vV2mOrIp72m+Nfg/O0D8tbGwZ7C5wzmBTieSaEIPVpWWCG4chz9d0hL+j67X6AIfC+PGCHEWaCcLkmmj3M7rbgqtnL4FB71qboz50QTbDxlV62SRDwiNI4PKhawvSdm8JJw8QDZ0TIB1Fztz9+QoJeY23RUu0XdoTHfsv+7uKxG5dLKcT5u2SELwSS45nu8Eder64PVIc1MwlYYI5Rgu7ZZJrO5BnXgwCyIGULPRtNJQkicl4BgmJ1AbPZWLLoO6KX59Cw/A39cKG4OmuS7QZSjrerPwV306XW6lKqWWAc8Go"
 }
